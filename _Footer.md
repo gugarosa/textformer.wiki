@@ -1,0 +1,1 @@
+[`textformer`](https://github.com/gugarosa/textformer)© Copyright 2020 – Licensed by [GPL-3.0](https://github.com/gugarosa/textformer/blob/master/LICENSE)
