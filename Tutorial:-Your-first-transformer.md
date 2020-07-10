@@ -57,4 +57,4 @@ text = seq2seq.generate_text('Mr. Dursley', source, length=100, temperature=0.5)
 print(' '.join(text))
 ```
 
-Moreover, there you go! Just sequentially put this instruction in a single file and run it. You can also get the file in examples/applications/generation/seq2seq_generation.py. Stay focus, and you should be ready for everything.
+There you go! Just sequentially put this instruction in a single file and run it. You can also get the file in examples/applications/generation/seq2seq_generation.py. Stay focus, and you should be ready for everything.
